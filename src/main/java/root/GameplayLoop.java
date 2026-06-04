@@ -39,6 +39,11 @@ public class GameplayLoop {
             }
 
             tamagotchi.progressTime();
+
+            if(!tamagotchi.isAlive()) {
+                IO.println("Your tamagotchi has become an angel...");
+                stop();
+            }
         }
     }
 
